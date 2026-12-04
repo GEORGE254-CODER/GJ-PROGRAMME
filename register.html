@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register your interest in joining a student club.">
+  <title>Register | Student Club Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Student Club Portal home"><span class="brand-mark" aria-hidden="true">SC</span><span>Student Club<span class="brand-light"> Portal</span></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="clubs.html">Our Clubs</a><a class="active" href="register.html" aria-current="page">Register</a></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero register-hero"><div class="container page-hero-inner"><p class="eyebrow">Your next chapter starts here</p><h1>Let’s get you <span>connected.</span></h1><p>Share a few details and tell us which club you’d like to explore.</p></div></section>
+    <section class="section registration-section"><div class="container registration-layout">
+      <div class="registration-aside"><p class="eyebrow">Welcome aboard</p><h2>Small step. Big possibilities.</h2><p>Complete the form to register your interest. A club coordinator can help you find out about the next meeting and what to bring.</p><div class="aside-info"><span class="aside-icon" aria-hidden="true">✉</span><div><strong>Need a hand?</strong><p>Email <a href="mailto:clubs@campus.edu">clubs@campus.edu</a> and we’ll be happy to help.</p></div></div><div class="aside-info"><span class="aside-icon" aria-hidden="true">♡</span><div><strong>New members welcome</strong><p>No experience is needed—just an interest in getting involved.</p></div></div><div class="registration-art"><img src="club-community.svg" alt="Students welcoming new members to their club"></div></div>
+      <div class="form-card"><div class="form-heading"><h2>Student registration</h2><p>Fields marked with <span aria-hidden="true">*</span> are required.</p></div>
+        <form action="#" method="post">
+          <div class="form-row"><div class="form-field"><label for="full-name">Full name <span>*</span></label><input type="text" id="full-name" name="full-name" autocomplete="name" placeholder="e.g. Alex Morgan" required></div><div class="form-field"><label for="registration-number">Registration number <span>*</span></label><input type="text" id="registration-number" name="registration-number" placeholder="e.g. STU2025001" required></div></div>
+          <div class="form-row"><div class="form-field"><label for="email">Email address <span>*</span></label><input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.edu" required></div><div class="form-field"><label for="password">Create a password <span>*</span></label><input type="password" id="password" name="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required></div></div>
+          <div class="form-row"><div class="form-field"><label for="course">Course of study <span>*</span></label><select id="course" name="course" required><option value="" selected disabled>Select your course</option><option>Computer Science</option><option>Engineering</option><option>Environmental Science</option><option>Business Administration</option><option>Arts and Humanities</option><option>Other</option></select></div><div class="form-field"><label for="preferred-club">Preferred club <span>*</span></label><select id="preferred-club" name="preferred-club" required><option value="" selected disabled>Choose a club</option><option>ICT and Programming Club</option><option>Robotics and Innovation Club</option><option>Environmental Conservation Club</option><option>Business and Entrepreneurship Club</option><option>I’m open to suggestions</option></select></div></div>
+          <fieldset class="choice-group"><legend>Gender</legend><div class="choice-options"><label class="choice-label"><input type="radio" name="gender" value="female"> Female</label><label class="choice-label"><input type="radio" name="gender" value="male"> Male</label><label class="choice-label"><input type="radio" name="gender" value="non-binary"> Non-binary</label><label class="choice-label"><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label></div></fieldset>
+          <fieldset class="choice-group"><legend>What are you interested in?</legend><div class="choice-options"><label class="choice-label"><input type="checkbox" name="interests" value="learning"> Learning new skills</label><label class="choice-label"><input type="checkbox" name="interests" value="projects"> Team projects</label><label class="choice-label"><input type="checkbox" name="interests" value="events"> Events and meetups</label><label class="choice-label"><input type="checkbox" name="interests" value="leadership"> Leadership</label></div></fieldset>
+          <div class="form-field"><label for="additional-info">Additional information</label><textarea id="additional-info" name="additional-info" rows="4" placeholder="Tell us about your interests, experience or any questions you have…"></textarea></div>
+          <div class="form-actions"><button class="button button-primary" type="submit">Submit registration <span aria-hidden="true">→</span></button><button class="button button-outline" type="reset">Clear form</button></div>
+          <p class="form-note">This student project form is a design demonstration and does not send or store your information.</p>
+        </form>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">SC</span><span>Student Club<span class="brand-light"> Portal</span></span></a><p>Find your people. Find your purpose.</p></div><div class="footer-contact"><h2>Get in touch</h2><p><a href="mailto:clubs@campus.edu">clubs@campus.edu</a></p><p>Student Activities Office · Campus Centre, Room 204</p></div><div class="footer-links"><h2>Quick links</h2><a href="index.html">Home</a><a href="about.html">About the portal</a><a href="clubs.html">Browse clubs</a></div></div><div class="container footer-bottom"><span>© 2025 Student Club Portal</span><span>Made for curious minds.</span></div></footer>
+</body>
+</html>
